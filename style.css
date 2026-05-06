@@ -1,0 +1,71 @@
+body
+{
+  color: rgb(128, 26, 26);
+  background: #1161ca;
+}
+span
+{
+  font-size: 30px;
+}
+#camera , #result
+{
+  border: 2px dashed black;
+  width: 350px;
+  height: 300px; 
+}
+#result_gesture_name 
+{
+  color: rgb(126, 7, 7);
+}
+.gesture_name
+{
+  font-size: 40px;
+}
+.gesture
+{
+  font-size:48px;
+}
+
+.heading
+{
+  font-size: 18px;
+  border-radius: 10px;
+  letter-spacing: 10px;
+}
+
+#font {
+    font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+.playwrite-ie-12345 {
+  font-family: "Playwrite IE", cursive;
+  font-optical-sizing: auto;
+  font-weight: 400; 
+  font-style: normal;
+}
+
+.banner {
+  background-color: rgb(64, 224, 208);
+  border: 5px solid rgb(115, 179, 14);
+  text-align: center;
+  padding: 10px;
+}
+
+.gesture-bar {
+  background-color: #1161ca;
+  display: inline-flex;
+}
+
+.gesture-bar span {
+  padding: 8px 13px;
+  color: yellow;
+  font-size: 24px;
+  border-right: 2px solid white; 
+}
+
+/* remove line on last emoji */
+.gesture-bar span:last-child {
+  border-right: none;
+}

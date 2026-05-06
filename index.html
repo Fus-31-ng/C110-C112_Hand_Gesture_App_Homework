@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hand Gesture Web App</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"></script>
+
+    <script src="https://unpkg.com/ml5@0.4.3/dist/ml5.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/webcamjs/1.0.26/webcam.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playwrite+IE:wght@100..400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="style.css">
+  </head>
+
+  <body>
+  <div class="container">
+  
+    <center>
+        <div class="banner">
+      <h3 class="playwrite-ie-12345" class="btn btn-warninh heading">Hand Gesture Web App
+        <br><br>
+        <span>&#9757;</span>
+        <span>&#128079;</span>
+        <span>&#9994;<span>
+        <span>&#9995;</span>
+        <span>&#9997;</span>
+        <span>&#128076;</span>
+        <span>&#128080;</span>
+        <span>&#128075;</span>
+        <span>&#9996;</span>
+      </h3>
+      </div>
+      <br><br>
+
+      <p class="playwrite-ie-12345" style="font-size: 22px;">Take a picture of a gesture to know its meaning
+      	<br>
+        <b style="font-size: 18px;" class="playwrite-ie-12345">On the following gestures the model is trained - </b>
+        <br>
+     
+      <div class="gesture-bar">
+  <span>&#128070;</span> <span>&#128076;</span> <span>&#9996;</span><span>&#128077;</span> <span>	
+&#128073;</span>  <span>&#9995;</span> <span>&#128078;</span> <span>	
+&#128072;</span>
+</div>
+       
+        <br>
+      </p>
+
+      <div class="col-md-4 col-sm-12 col-xs-12">
+        <label id="font">Webcam View - </label>
+        <div id="camera"></div>
+        <br><br>
+        <button id="font" onclick="take_snapshot();" class="btn btn-warning">Capture Image</button>
+        </div>
+
+        <div class="col-md-4 col-sm-12 col-xs-12">
+          <label id="font">Prediction 1 - </label>
+          <p class="gesture_name" id="result_gesture_name"></p>
+          <p class="gesture" id="update_gesture"></p>
+
+          </div>
+	      
+        <div class="col-md-4 col-sm-12 col-xs-12">
+        <label id="font">Snapshot - </label>
+          <div id="result"></div>
+        <br><br>
+          <button id="font" onclick="check();" class="btn btn-success">Predict Hand Gesture</button>
+        
+</div>
+    </center>
+
+  </div>
+
+<script src="main.js"></script>
+
+  </body>
+</html>
